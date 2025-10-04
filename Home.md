@@ -68,4 +68,4 @@ Check out CONTRIBUTING.md (WIP) for more info! 💪
 
 ## 📜 License
 
-This project is licensed under the ISC.
+This project is licensed under ISC.
