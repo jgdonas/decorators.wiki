@@ -47,7 +47,7 @@ console.log(heavyComputation(5)); // cached → 25
 
 ## 🗺️ Roadmap
 
-The full roadmap is available in our [roadmap](./docs/roadmap.md).
+The full roadmap is available in our [roadmap](https://github.com/jgdonas/decorators/wiki/Roadmap).
 
 - 📊 Phase 1: Observability & Telemetry (in progress)
 
