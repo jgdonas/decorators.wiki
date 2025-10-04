@@ -63,7 +63,7 @@ The full roadmap is available in our [roadmap](https://github.com/jgdonas/decora
 
 Contributions are welcome! 🎉
 
-Check out [CONTRIBUTING.md](https://github.com/jgdonas/decorators/wiki/Roadmap) for more info! 💪
+Check out CONTRIBUTING.md (WIP) for more info! 💪
 
 
 ## 📜 License
