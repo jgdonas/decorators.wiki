@@ -63,7 +63,7 @@ The full roadmap is available in our [roadmap](./docs/roadmap.md).
 
 Contributions are welcome! 🎉
 
-Check out [CONTRIBUTING.md](./docs/contributing.md) for more info! 💪
+Check out [CONTRIBUTING.md](https://github.com/jgdonas/decorators/wiki/Roadmap) for more info! 💪
 
 
 ## 📜 License
